@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AntiStrix Studio</title>
-<meta name="description" content="AntiStrix Studio — студия, которая разрабатывает приложения от себя. PC Control 2.0: глобальное управление компьютером с телефона.">
+<meta name="description" content="AntiStrix Studio — студия, которая разрабатывает приложения от себя. PC Control 2.1: глобальное управление компьютером с телефона.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&amp;family=Unbounded:wght@500;600&amp;display=swap" rel="stylesheet">
@@ -36,8 +36,6 @@ svg.i{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.7;stroke
 .top{position:sticky;top:0;z-index:20;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
 .top.sc{background:rgba(2,8,24,.78);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-color:var(--line)}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 22px}
-.logo{display:flex;align-items:center;gap:10px;font-family:var(--head);font-weight:600;font-size:15px}
-.logo b{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--c);color:var(--dk);font-size:13px}
 .tabs{position:relative;display:flex;padding:4px;border-radius:12px;background:rgba(0,8,30,.5);border:1px solid var(--line)}
 .tabs button{position:relative;z-index:1;padding:9px 22px;border:0;border-radius:9px;background:none;color:var(--mut);font-weight:500;font-size:15px;transition:color .25s}
 .tabs button[aria-selected=true]{color:var(--dk)}
@@ -234,7 +232,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
 
 <header class="top" id="top">
  <div class="wrap bar">
-  <a class="logo" href="#studio" data-go="studio"><b>AS</b>AntiStrix Studio</a>
   <div class="tabs" role="tablist">
    <span class="ind"></span>
    <button role="tab" id="t-studio" data-go="studio" aria-selected="true">Студия</button>
@@ -289,7 +286,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
    <section class="s">
     <div class="feat rv">
      <div>
-      <span class="chip">Версия 2.0</span>
+      <span class="chip">Версия 2.1</span>
       <h2>PC Control</h2>
       <p>Глобальное управление над вашим ПК с телефона. Всё защищено, а Strix AI помогает везде на компьютере.</p>
       <div class="btns"><button class="btn main" data-go="download"><svg class="i"><use href="#down"/></svg>Скачать</button><button class="btn" data-go="projects">Открыть проект</button></div>
@@ -320,7 +317,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
   <div class="wrap">
    <div class="proj">
     <div>
-     <span class="chip">Версия 2.0</span>
+     <span class="chip">Версия 2.1</span>
      <h1>PC Control</h1>
      <p class="lead">Глобальное управление над вашим ПК.</p>
      <p class="sub">Выключение, скриншоты, запуск программ и браузер с телефона. Всё защищено, а Strix AI помогает везде на компьютере.</p>
@@ -343,7 +340,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
    </div>
 
    <div class="facts rv">
-    <div><b>2.0</b><span>актуальная версия</span></div>
+    <div><b>2.1</b><span>актуальная версия</span></div>
     <div><b>4</b><span>шага до подключения</span></div>
     <div><b>2</b><span>платформы: Android и Windows</span></div>
    </div>
@@ -388,15 +385,15 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
       <div class="ic"><svg class="i"><use href="#devices"/></svg></div>
       <h3>Для Android</h3>
       <p>Приложение-пульт. Устанавливается из APK-файла.</p>
-      <a class="btn main" href="https://github.com/daksukaevmalik181-create/pccontrol/releases/latest/download/app-release.apk"><svg class="i"><use href="#down"/></svg>Скачать для Android</a>
-      <span class="note">Версия 2.0 · Android</span>
+      <a class="btn main" href="https://github.com/daksukaevmalik181-create/pccontrol/releases/download/v2.1/app-release.apk"><svg class="i"><use href="#down"/></svg>Скачать для Android</a>
+      <span class="note">Версия 2.1 · Android · около 80 МБ</span>
      </div>
      <div class="card rv" style="--d:.1s">
       <div class="ic"><svg class="i"><use href="#monitor"/></svg></div>
       <h3>Для Windows</h3>
       <p>Программа-агент на компьютере. Запускается двойным щелчком, установка не нужна.</p>
-      <a class="btn main" href="https://github.com/daksukaevmalik181-create/pccontrol/releases/latest/download/PCControlAgent.exe"><svg class="i"><use href="#down"/></svg>Скачать для Windows</a>
-      <span class="note">Версия 2.0 · Windows 10 и 11</span>
+      <a class="btn main" href="https://github.com/daksukaevmalik181-create/pccontrol/releases/download/v2.1/PCControlAgent.exe"><svg class="i"><use href="#down"/></svg>Скачать для Windows</a>
+      <span class="note">Версия 2.1 · Windows 10 и 11 · около 26 МБ</span>
      </div>
     </div>
     <ol class="steps">
